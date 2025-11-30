@@ -1,0 +1,31 @@
+Objectif :
+Dans ce projet, j’ai travaillé avec YOLOv8 pour détecter et compter des objets
+dans des vidéos. Les objets que je devais trouver étaient les personnes, les vélos,
+les voitures et les camions. Le but était aussi de suivre chaque objet et de
+sauvegarder les informations dans une petite base de données.
+
+Méthode :
+J’ai utilisé les vidéos qui étaient données et je les ai mises dans le dossier data.
+Le programme lit la vidéo image par image et YOLOv8 trouve les objets. Ensuite,
+j’affiche les boîtes, les noms et les numéros des objets, comme dans les cours que
+on a déjà faits. Il y a aussi une ligne qui compte les objets lorsqu’ils passent dessus.
+Toutes les informations importantes sont enregistrées dans une base SQLite.
+
+Ce que j’ai fait :
+– J’ai détecté les objets demandés (personne, vélo, voiture, camion)  
+– J’ai suivi les objets avec un ID  
+– J’ai fait le comptage quand ils passent la ligne  
+– J’ai utilisé deux vidéos différentes  
+– J’ai enregistré les données dans la base de données  
+– J’ai affiché le résultat en direct avec OpenCV  
+– J’ai gardé le même style que dans les premiers cours  
+
+Résultats :
+Les objets sont bien détectés dans les deux vidéos. Le comptage fonctionne et
+la base de données garde les informations. L’affichage ressemble aux exercices
+qu’on a faits, avec les boîtes et les numéros.
+
+Conclusion :
+Ce projet m’a aidé à mieux comprendre comment utiliser YOLOv8 et comment faire
+un petit système qui détecte et compte des objets. Ça m’a aussi appris à organiser
+un projet avec plusieurs fichiers et une base de données, même si je débute encore.
